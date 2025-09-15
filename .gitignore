@@ -14,3 +14,7 @@
 .cxx
 local.properties
 /.idea/deploymentTargetDropDown.xml
+
+# .gitignore
+app/src/main/res/raw/service_account.json
+
