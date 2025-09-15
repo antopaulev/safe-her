@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "422334336310",
+    "project_id": "sheguard-f92fb",
+    "storage_bucket": "sheguard-f92fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422334336310:android:b856b5a8321946058a7797",
+        "android_client_info": {
+          "package_name": "com.android.sheguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvdrSlLLdPOhvL1FuhDorPdMHOGFnWIh0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
